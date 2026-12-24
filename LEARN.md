@@ -11,6 +11,19 @@ training and data pipelines in the files named below.
 > parameter model trained on the bounded data described here has limited
 > knowledge, instruction following, and reasoning ability.
 
+## Learning path
+
+1. [What is a language model?](#1-what-is-a-language-model)
+2. [Transformer overview](#2-transformer-overview)
+3. [Attention, step by step](#3-attention-step-by-step)
+4. [Output scores and the learning objective](#4-output-scores-and-the-learning-objective)
+5. [Data and reproducibility](#5-data-and-reproducibility)
+6. [Configuration and training choices](#6-configuration-and-training-choices)
+7. [KV cache: faster autoregressive generation](#7-kv-cache-faster-autoregressive-generation)
+8. [Sampling and generation](#8-sampling-and-generation)
+9. [Project map and hands-on path](#9-project-map-and-hands-on-path)
+10. [Further reading](#10-further-reading)
+
 ## 1. What is a language model?
 
 A language model estimates the next token given the tokens seen so far. For a
